@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5950f82d-da0d-499a-b0c5-260dd1ae0230" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/DigitalLibraryManagementSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/database/DBConnection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/Book.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/IssuedBook.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/service/AdminLoginService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/service/BookService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/service/LoginService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/service/StudentLoginService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/session/UserSession.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/AddBookFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/AdminDashboardFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/AdminLoginFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/DeleteBookFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/IssueBookFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/IssuedBooksFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/LoginFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/ReturnBookFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/SearchBookFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/StudentDashboardFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/UpdateBookFrame.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/ui/ViewBooksFrame.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3H4Z9mLaCNkjY9p3OO8JiC0BQRm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/shiva/IdeaProjects/DigitalLibraryManagementSystem/DigitalLibraryManagementSystem/src/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5950f82d-da0d-499a-b0c5-260dd1ae0230" name="Changes" comment="" />
+      <created>1785129154557</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1785129154557</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
